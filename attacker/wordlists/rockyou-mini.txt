@@ -1,0 +1,15 @@
+password
+123456
+qwerty
+iloveyou
+admin
+lab123
+welcome
+football
+monkey
+dragon
+passw0rd
+Pa$$w0rd
+Lab123!
+
+
